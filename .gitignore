@@ -1,0 +1,9 @@
+/bin/
+/data/
+/.env
+/*.exe
+/coverage.out
+*.local
+
+# Python integration tools
+__pycache__/
